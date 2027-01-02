@@ -1,0 +1,165 @@
+
+/* PROJECTS SECTION */
+
+.projects-section {
+    padding: 70px 6%;
+    background: #f7f5f2;
+}
+
+/* PROJECTS HEADING */
+
+.projects-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.projects-heading span {
+    color: #a66b45;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.projects-heading h2 {
+    font-size: 38px;
+    color: #252525;
+    margin: 10px 0;
+}
+
+.projects-heading p {
+    color: #666666;
+    font-size: 15px;
+}
+
+/* PROJECTS CONTAINER */
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* PROJECT CARD */
+
+.project-card {
+    background: #ffffff;
+    border: 1px solid #e5ded7;
+    border-radius: 25px;
+    padding: 30px;
+    min-height: 390px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* PROJECT TOP */
+
+.project-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+/* PROJECT ICON */
+
+.project-icon {
+    width: 75px;
+    height: 75px;
+    background: #f1ece7;
+    color: #a66b45;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+}
+
+/* PROJECT NUMBER */
+
+.project-number {
+    font-size: 32px;
+    font-weight: 700;
+    color: #c4b5a8;
+}
+
+/* PROJECT TITLE */
+
+.project-card h3 {
+    font-size: 27px;
+    color: #252525;
+    margin-bottom: 8px;
+}
+
+/* PROJECT SUBTITLE */
+
+.project-card h4 {
+    font-size: 18px;
+    color: #a66b45;
+    margin-bottom: 18px;
+}
+
+/* PROJECT DESCRIPTION */
+
+.project-description {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* PROJECT BOTTOM */
+
+.project-bottom {
+    margin-top: auto;
+}
+
+/* PROJECT TECHNOLOGY */
+
+.project-tech {
+    display: inline-block;
+    background: #f1ece7;
+    color: #655447;
+    padding: 10px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .projects-section {
+        padding: 50px 20px;
+    }
+
+    .projects-heading h2 {
+        font-size: 32px;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .project-card {
+        min-height: 360px;
+        padding: 25px;
+    }
+}

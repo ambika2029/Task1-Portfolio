@@ -1,0 +1,75 @@
+
+/* SKILLS SECTION */
+
+.skills-section {
+    padding: 85px 10%;
+    background: #f7f5f2;
+}
+
+/* SKILLS CONTAINER */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* SKILL CARD */
+
+.skill-card {
+    text-align: center;
+    background: #ffffff;
+    padding: 35px 20px;
+    border-radius: 18px;
+    border: 1px solid #e5ded7;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* SKILL ICON */
+
+.skill-icon {
+    font-size: 45px;
+    color: #a66b45;
+    margin-bottom: 18px;
+}
+
+/* SKILL HEADING */
+
+.skill-card h3 {
+    color: #252525;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* SKILL DESCRIPTION */
+
+.skill-card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 750px) {
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skills-section {
+        padding: 65px 6%;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+}

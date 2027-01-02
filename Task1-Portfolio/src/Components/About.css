@@ -1,0 +1,83 @@
+
+/* ABOUT SECTION */
+
+.about-section {
+    padding: 85px 10%;
+    background: #f7f5f2;
+}
+
+/* ABOUT CONTENT */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+/* ABOUT TEXT */
+
+.about-text h3 {
+    font-size: 27px;
+    color: #252525;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.about-text p {
+    color: #666666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-text .primary-btn {
+    margin-top: 15px;
+}
+
+/* ABOUT CARDS */
+
+.about-cards {
+    display: grid;
+    gap: 18px;
+}
+
+.about-card {
+    padding: 23px;
+    background: #ffffff;
+    border: 1px solid #e5ded7;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* CARD HEADING */
+
+.about-card h3 {
+    color: #a66b45;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+/* CARD PARAGRAPH */
+
+.about-card p {
+    color: #555555;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 750px) {
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section {
+        padding: 65px 6%;
+    }
+}
